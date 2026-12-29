@@ -2,8 +2,6 @@
 
 A modular, simulation-based autonomous-vehicle prototype that integrates multi-sensor data, perception, uncertainty estimation, motion planning, safety supervision, and simulated vehicle execution.
 
-> **Project status:** The implemented prototype covers the sensor pipeline, perception/state estimation, planner, Safety Supervisor, and simulated vehicle execution. Full execution-feedback learning/adaptation is considered future work and should not be described as completed. This is a simulation prototype—not a road-tested or safety-certified autonomous vehicle.
-
 ## 1. Project Overview
 
 Autonomous vehicles must make decisions using sensor observations that may be noisy, incomplete, delayed, or uncertain. This project explores a modular pipeline that combines multiple sensor streams and decision components to support safer motion decisions under uncertainty.
@@ -73,15 +71,8 @@ av_closed_loop/
 ├── vehicle_execution/
 │   └── motion_execution.py
 ├── project_demo.py
-├── project_demo_v2.py
-├── project_demo_v3.py
-├── project_demo_detailed_inspector.py
-├── project_demo_detailed_inspector_headings.py
-├── project_demo_routing_corrected.py
 ├── run_full_pipeline.sh
-├── run_full_pipeline_with_dashboard.sh
 ├── live_pipeline_dashboard_safety_decisions.py
-├── live_pipeline_dashboard_safety_decisions_no_stop.py
 ├── requirements.txt
 └── README.md
 ```
@@ -290,12 +281,10 @@ pip install -r requirements.txt
 - Simulation-based prototype; no real vehicle deployment or road testing.
 - Safety Supervisor is rule-based and should not be interpreted as a formal safety guarantee.
 - Module metrics are not equivalent to end-to-end autonomous-driving performance.
-- AI Corrector is recommendation/diagnostic-only; model training and autonomous adaptation are not implemented as a completed feature.
 - Full closed-loop learning from planned-versus-executed trajectory feedback remains a future extension unless verified in the current repository.
 
 ## 13. Future Work
 
-- Integrate planned-versus-executed trajectory feedback into a validated closed-loop learning process.
 - Improve uncertainty calibration and degraded-mode handling.
 - Conduct systematic scenario-based evaluation.
 - Add reproducible experiment configurations and metrics.
@@ -310,7 +299,6 @@ If you use this repository in academic work, cite the project title and authors 
 Project team:
 - Vakani V. H. S. Srikar
 - Nerella Suryatarun
-- Indukuri Manoj Venkat Verma
 
 Guide: Dr. P. Lakshmi Prasanna
 
