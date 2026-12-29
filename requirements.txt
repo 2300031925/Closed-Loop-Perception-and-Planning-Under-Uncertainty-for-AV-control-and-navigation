@@ -1,0 +1,20 @@
+# Python dependencies for the project (ROS 2 is installed separately)
+# Install with: python3 -m pip install -r requirements.txt
+# Confirm package compatibility with your Python and ROS 2 environment.
+
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+opencv-python
+PyYAML
+requests
+tqdm
+
+# Optional ML / visualization dependencies, if used by scripts in your checkout:
+torch
+torchvision
+ultralytics
+plotly
+streamlit
